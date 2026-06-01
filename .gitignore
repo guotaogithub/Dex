@@ -1,0 +1,12 @@
+# Build output
+TokenMonitorBar
+*.o
+
+# macOS
+.DS_Store
+*.swp
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc

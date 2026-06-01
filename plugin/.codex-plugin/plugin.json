@@ -1,0 +1,20 @@
+{
+  "name": "token-monitor",
+  "version": "1.0.0+codex.20260529041624",
+  "description": "Monitor Codex context usage and daily token consumption directly in the interface.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Token Monitor",
+    "shortDescription": "Track context usage & daily token spend in Codex.",
+    "longDescription": "Token Monitor reads Codex's local SQLite logs to display real-time context window fill percentage and cumulative daily token consumption, broken down by model and thread. Stay on top of your token budget without leaving the app.",
+    "developerName": "Local developer",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": "Show my token usage and context status."
+  }
+}
